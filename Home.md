@@ -17,8 +17,8 @@ Slack Channel
 --- Misc items from an deprecated project board
 **Hack for LA Social Media**
 - [Twitter](https://twitter.com/hackforla)
-- [Instagram]()
+- [Instagram](https://www.instagram.com/hackforla)
 - [GitHub hackforla](https://github.com/hackforla)
 - [GitHub 100Automations](https://github.com/100automations)
 - [Facebook](https://www.facebook.com/hackforla)
-- [Slack Signup](https://hackforla-slack.herokuapp.com/)
+- [Slack Signup](https://hackforla-slack.herokuapp.com/) - this no longer works
