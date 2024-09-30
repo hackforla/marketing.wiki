@@ -22,7 +22,8 @@ Welcome to the marketing wiki!
     - [Citizen Engagement](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Citizen+Engagement%22)
     - [Social Safety Net](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Social+Safety+Net%22)
     - [Diversity Equity and Inclusion](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Diversity+Equity+and+Inclusion%22)
-    - [Environment](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Environment%22)   
+    - [Environment](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Environment%22)  
+    - [Justice](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Justice%22)
 </details>
 
 ### Issue Templates
