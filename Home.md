@@ -2,6 +2,11 @@ Welcome to the marketing wiki!
 
 ### NEW GitHub Project Boards for prioritizing issues and tracking tasks
 - [CoP: Marketing: Project Board](https://github.com/orgs/hackforla/projects/111)
+  - [all issues tab](https://github.com/orgs/hackforla/projects/111/views/1)
+  - [org tab](https://github.com/orgs/hackforla/projects/111/views/3)
+  - [projects tab](https://github.com/orgs/hackforla/projects/111/views/2)
+  - [messaging tab](https://github.com/orgs/hackforla/projects/111/views/5)
+  - [CoPs tab](https://github.com/orgs/hackforla/projects/111/views/6)
 - [HfLA: Project Team Tasks](https://github.com/orgs/hackforla/projects/7)
 
 ### OLD GitHub Project Boards for prioritizing issues and tracking tasks
