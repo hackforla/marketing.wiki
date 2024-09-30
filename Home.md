@@ -11,7 +11,7 @@ Google Drive
 
 Slack Channel
 
-- To join Hack for LA's slack, self invite [here](https://hackforla.org/slack), then join us on our team slack channel #hfla-marketing
+- Marketing Slack channel #hfla-marketing
 
 
 --- Misc items from an deprecated project board
