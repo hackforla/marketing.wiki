@@ -18,6 +18,13 @@ Welcome to the marketing wiki!
   - [Program Areas tab](https://github.com/orgs/hackforla/projects/7/views/11)
 </details>
 
+<details><summary>Issue Templates</summary>
+
+  - [Collect Marketing Assets for [INSERT PROJECT NAME]](https://github.com/hackforla/marketing/issues/new?assignees=&labels=feature%3A+marketing+inventory+checklist&projects=&template=collect-marketing-assets-for--insert-project-name-.md&title=Collect+Marketing+Assets+for+%5BINSERT+PROJECT+NAME%5D)
+  - [Define Marketing Objectives for [INSERT PROJECT NAME]](https://github.com/hackforla/marketing/issues/new?assignees=&labels=documentation%2C+Level%3A+Learning%2C+Skill%3A+Brand+Strategy%2C+Skill%3A+Digital+Marketing%2C+Skill%3A+Media+Strategy&projects=&template=define-marketing-objectives-for--insert-project-name-.md&title=Define+Marketing+Objectives+for+%5BINSERT+PROJECT+NAME%5D+project)
+  - [Step 1: Create Marketing Epic for [INSERT PROJECT NAME]](https://github.com/hackforla/marketing/issues/new?assignees=&labels=feature%3A+project+marketing+epic%2C+Level%3A+Learning%2C+Marketing+Type%3A+Project%2C+milestone%3A+missing%2C+PA%3A+missing%2C+role%3A+marketing+manager%2C+S%3A+missing%2C+size%3A+0.25pt%2C+Skill%3A+Marketing+Operations%2C+Skill%3A+Project+Management&projects=&template=step-1--create-marketing-epic-for--insert-project-name-.md&title=Epic%3A+Marketing%3A+%5BName+of+Project%5D)
+</details>
+
 ### Marketing Guides 
 - [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
 ### Google Drive
