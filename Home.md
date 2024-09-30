@@ -8,7 +8,12 @@ Welcome to the marketing wiki!
   - [messaging tab](https://github.com/orgs/hackforla/projects/111/views/5)
   - [CoPs tab](https://github.com/orgs/hackforla/projects/111/views/6)
 - [HfLA: Project Team Tasks](https://github.com/orgs/hackforla/projects/7)
-
+  - [all issues tab](https://github.com/orgs/hackforla/projects/7)
+  - [Google Drive Migration TAB](https://github.com/orgs/hackforla/projects/7/views/5)
+  - [Calendaring tab](https://github.com/orgs/hackforla/projects/7/views/7)
+  - [Marketing tab](https://github.com/orgs/hackforla/projects/7/views/9)
+  - [Accomplishments tab](https://github.com/orgs/hackforla/projects/7/views/10)
+  - [Program Areas tab](https://github.com/orgs/hackforla/projects/7/views/11)
 ### OLD GitHub Project Boards for prioritizing issues and tracking tasks
 - [Organizational Marketing](https://github.com/hackforla/marketing/projects/2)
 - [Product Marketing](https://github.com/hackforla/marketing/projects/1)
