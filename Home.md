@@ -16,15 +16,15 @@ Welcome to the marketing wiki!
   - [Marketing tab](https://github.com/orgs/hackforla/projects/7/views/9)
   - [Accomplishments tab](https://github.com/orgs/hackforla/projects/7/views/10)
   - [Program Areas tab](https://github.com/orgs/hackforla/projects/7/views/11)
-    - [Civic Tech Infrastructure](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Civic+Tech+Infrastructure%22)
-    - [Workforce Development](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Workforce+Development%22)
-    - [Voting and Representation](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Voting+and+Representation%22)
+    - [all](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+all%22)
     - [Citizen Engagement](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Citizen+Engagement%22)
-    - [Social Safety Net](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Social+Safety+Net%22)
+    - [Civic Tech Infrastructure](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Civic+Tech+Infrastructure%22)
     - [Diversity Equity and Inclusion](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Diversity+Equity+and+Inclusion%22)
     - [Environment](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Environment%22)  
     - [Justice](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Justice%22)
-    - [all](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+all%22)
+    - [Social Safety Net](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Social+Safety+Net%22)
+    - [Voting and Representation](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Voting+and+Representation%22)
+    - [Workforce Development](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Workforce+Development%22)
 </details>
 
 ### Issue Templates
