@@ -18,6 +18,8 @@ Welcome to the marketing wiki!
 - [Organizational Marketing](https://github.com/hackforla/marketing/projects/2)
 - [Product Marketing](https://github.com/hackforla/marketing/projects/1)
 
+### Marketing Guides 
+- [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
 ### Google Drive
 
 - [Marketing and Communications](https://drive.google.com/drive/u/1/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ)
