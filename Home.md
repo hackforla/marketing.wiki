@@ -16,6 +16,7 @@ Welcome to the marketing wiki!
   - [Marketing tab](https://github.com/orgs/hackforla/projects/7/views/9)
   - [Accomplishments tab](https://github.com/orgs/hackforla/projects/7/views/10)
   - [Program Areas tab](https://github.com/orgs/hackforla/projects/7/views/11)
+    - [Civic Tech Infrastructure](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Civic+Tech+Infrastructure%22)
 </details>
 
 ### Issue Templates
