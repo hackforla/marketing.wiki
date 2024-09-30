@@ -19,6 +19,7 @@ Welcome to the marketing wiki!
     - [Civic Tech Infrastructure](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Civic+Tech+Infrastructure%22)
     - [Workforce Development](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Workforce+Development%22)
     - [Voting and Representation](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Voting+and+Representation%22)
+    - [Citizen Engagement](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Citizen+Engagement%22)
 </details>
 
 ### Issue Templates
