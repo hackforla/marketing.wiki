@@ -1,7 +1,7 @@
 Welcome to the marketing wiki!
 
 ### NEW GitHub Project Boards for prioritizing issues and tracking tasks
-<details><summary>Boards></summary>
+<details><summary>Boards</summary>
 
 - [CoP: Marketing: Project Board](https://github.com/orgs/hackforla/projects/111)
   - [all issues tab](https://github.com/orgs/hackforla/projects/111/views/1)
