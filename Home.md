@@ -1,17 +1,20 @@
 Welcome to the marketing wiki!
 
 
-GitHub Project Boards for prioritizing issues and tracking tasks
+### GitHub Project Boards for prioritizing issues and tracking tasks
 - [Organizational Marketing](https://github.com/hackforla/marketing/projects/2)
 - [Product Marketing](https://github.com/hackforla/marketing/projects/1)
 
-Google Drive
+### Google Drive
 
 - [Marketing and Communications](https://drive.google.com/drive/u/1/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ)
 
-Slack Channel
+### Slack Channel
 
 - Marketing Slack channel #hfla-marketing
+
+### Resources
+- [Marketing Team Recruitment Messaging Document](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit?usp=sharing)
 
 
 --- Misc items from an deprecated project board
