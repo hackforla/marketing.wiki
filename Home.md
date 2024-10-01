@@ -27,6 +27,36 @@ Welcome to the marketing wiki!
     - [Workforce Development](https://github.com/orgs/hackforla/projects/7/views/11?filterQuery=label%3A%22epic%22+label%3A%22PA%3A+Workforce+Development%22)
 </details>
 
+### Issues by Active Project and CoP (as of 2024-10-01)
+<details><summary>List</summary>
+P: [311 Data](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+311+Data%22)
+P: [BallotNav](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+BallotNav%22)
+P: [Brigade Organizers Playbook](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Brigade+Organizers+Playbook%22)
+P: [Civic Tech Jobs](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Civic+Tech+Jobs%22)
+P: [Expunge Assist](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Expunge+Assist%22)
+P: [Food Oasis](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Food+Oasis%22)
+P: [Guides](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Guides%22)
+P: [HfLA Site](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+HfLA+Site%22)
+P: [Home Unite Us](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Home+Unite+Us%22)
+P: [Tech Work Experience](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Tech+Work+Experience%22)
+P: [Knowledgebase](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Knowledgebase%22)
+P: [Lucky Parking](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Lucky+Parking%22)
+P: [Open Community Survey](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Open+Community+Survey%22)
+P: [People Depot](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+People+Depot%22)
+P: [Tables](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Tables%22)
+P: [TDM Calculator](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+TDM+Calculator%22)
+P: [VRMS](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+VRMS%22)
+CoP: [Admin](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+Admin%22)
+CoP: [All](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+All%22)
+CoP: All: [Book Club](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+All%3A+Book+Club%22)
+CoP: [Data Science](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+Data+Science%22)
+CoP: [Devops](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+Devops%22)
+CoP: [Engineering](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+Engineering%22)
+CoP: [Marketing](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+Engineering%22)
+CoP: [PM](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+PM%22)
+CoP: [UI/UX](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22CoP%3A+UI%2FUX%22)
+</details>
+
 ### Issue Templates
 - [Step 1: Create Marketing Epic for [INSERT PROJECT NAME]](https://github.com/hackforla/marketing/issues/new?assignees=&labels=feature%3A+project+marketing+epic%2C+Level%3A+Learning%2C+Marketing+Type%3A+Project%2C+milestone%3A+missing%2C+PA%3A+missing%2C+role%3A+marketing+manager%2C+S%3A+missing%2C+size%3A+0.25pt%2C+Skill%3A+Marketing+Operations%2C+Skill%3A+Project+Management&projects=&template=step-1--create-marketing-epic-for--insert-project-name-.md&title=Epic%3A+Marketing%3A+%5BName+of+Project%5D)
 - [Collect Marketing Assets for [INSERT PROJECT NAME]](https://github.com/hackforla/marketing/issues/new?assignees=&labels=feature%3A+marketing+inventory+checklist&projects=&template=collect-marketing-assets-for--insert-project-name-.md&title=Collect+Marketing+Assets+for+%5BINSERT+PROJECT+NAME%5D)
