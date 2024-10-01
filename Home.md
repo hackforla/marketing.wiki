@@ -29,6 +29,7 @@ Welcome to the marketing wiki!
 
 ### Issues by Active Project and CoP (as of 2024-10-01)
 <details><summary>List</summary>
+
 P: [311 Data](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+311+Data%22)
 P: [BallotNav](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+BallotNav%22)
 P: [Brigade Organizers Playbook](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+Brigade+Organizers+Playbook%22)
