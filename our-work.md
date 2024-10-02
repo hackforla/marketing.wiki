@@ -25,7 +25,7 @@
 - [Videos for org and projects](https://github.com/hackforla/marketing/wiki/Videos)
 
 ### Upcoming Projects
-- Create an issue for sorting out the new Google marketing drive
+- [Sorting out the new Google Drive: Marketing](https://github.com/hackforla/marketing/issues/65)
 #### Create issue templates
 - Create Accomplishments Epic
   - Create Project Accomplishments epic issue template
