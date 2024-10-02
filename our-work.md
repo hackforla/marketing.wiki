@@ -7,6 +7,8 @@
 
 ### Tutorials
 ### Completed projects
+- Created Issue templates for
+  - 
 ### Projects in process
 
 ## Resources
