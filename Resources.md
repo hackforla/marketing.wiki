@@ -83,7 +83,7 @@
 - [Marketing Team Recruitment Messaging Document](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit?usp=sharing)
 
 
---- Misc items from an deprecated project board
+--- Misc items from a deprecated project board
 **Hack for LA Social Media**
 - [Twitter](https://twitter.com/hackforla)
 - [Instagram](https://www.instagram.com/hackforla)
