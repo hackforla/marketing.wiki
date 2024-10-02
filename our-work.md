@@ -24,6 +24,10 @@
 - Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
 - [Videos for org and projects](https://github.com/hackforla/marketing/wiki/Videos)
 
+### Upcoming Projects
+- Create Accomplishments Epic
+  - Create Project accomplishment epic issue template
+
 ## Resources
 #### Google Drive
 - [Marketing (Community of Practice)](https://drive.google.com/drive/folders/0AGAUfr5IS2YZUk9PVA) - NEW
