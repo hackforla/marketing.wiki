@@ -2,8 +2,7 @@
 
 
 
-### Marketing Guides 
-- [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
+
 
 ### Google Drive
 
