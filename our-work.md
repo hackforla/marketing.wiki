@@ -1,6 +1,6 @@
 # Our Work
 
-### Resources
+
 - [List of Resources](https://github.com/hackforla/marketing/wiki/Resources)
 - [Project Board, Issues, and Issue templates](https://github.com/hackforla/marketing/wiki/Project-Board,-Issues,-and-Issue-templates)
 - Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
@@ -11,3 +11,9 @@
 ### Completed projects
 ### Projects in process
 
+### Resources
+### Google Drive
+- [Marketing (Community of Practice)](https://drive.google.com/drive/folders/0AGAUfr5IS2YZUk9PVA) - NEW
+- [Marketing and Communications](https://drive.google.com/drive/u/0/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ) - OLD
+### Slack Channel
+- Marketing Slack channel [#hfla-marketing](https://app.slack.com/client/T04502KQX/C050L8Z5K)
