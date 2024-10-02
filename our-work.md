@@ -11,9 +11,9 @@
 ### Completed projects
 ### Projects in process
 
-### Resources
-### Google Drive
+## Resources
+#### Google Drive
 - [Marketing (Community of Practice)](https://drive.google.com/drive/folders/0AGAUfr5IS2YZUk9PVA) - NEW
 - [Marketing and Communications](https://drive.google.com/drive/u/0/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ) - OLD
-### Slack Channel
+#### Slack Channel
 - Marketing Slack channel [#hfla-marketing](https://app.slack.com/client/T04502KQX/C050L8Z5K)
