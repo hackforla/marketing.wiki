@@ -17,6 +17,7 @@
 - [Marketing Team Recruitment Messaging Document](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit?usp=sharing)
 
 ### Projects in Process
+- Get projects to make a [Project Marketing Epic](https://github.com/hackforla/marketing/issues/62) issue and connect existing issues and see which issues are left
 - Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
 - [Videos for org and projects](https://github.com/hackforla/marketing/wiki/Videos)
 
