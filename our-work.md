@@ -8,7 +8,12 @@
 ### Tutorials
 ### Completed projects
 - Created Issue templates for
-  - 
+  - Project Marketing Epic
+  - Project Marketing Asset Collection
+    - Example: [Collect Marketing Assets for 100 Automations](https://github.com/hackforla/marketing/issues/12)
+  - Define Project Marketing Objectives
+    - Example: [Define Marketing Objectives for 100 Automations project](https://github.com/hackforla/marketing/issues/36)
+
 ### Projects in process
 
 ## Resources
