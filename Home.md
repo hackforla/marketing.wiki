@@ -28,7 +28,7 @@ Welcome to the marketing wiki!
 </details>
 
 ### Issues by Active Project and CoP (as of 2024-10-01)
-<details><summary>List</summary>
+<details><summary>Issue tab by project</summary>
 
 - P: [311 Data](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+311+Data%22)
 - P: [BallotNav](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22P%3A+BallotNav%22)
