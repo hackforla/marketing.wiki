@@ -2,7 +2,7 @@
 
 ### Where we do the work
 - [Project Board, Issues, and Issue templates](https://github.com/hackforla/marketing/wiki/Project-Board,-Issues,-and-Issue-templates)
-- Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
+
 
 
 
@@ -14,10 +14,11 @@
   - Example: [Collect Marketing Assets for 100 Automations](https://github.com/hackforla/marketing/issues/12)
 - Define Project Marketing Objectives
   - Example: [Define Marketing Objectives for 100 Automations project](https://github.com/hackforla/marketing/issues/36)
-### Create recruitment messaging for new marketing volunteers
+#### Created recruitment messaging for new marketing volunteers
 - [Marketing Team Recruitment Messaging Document](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit?usp=sharing)
 
 ### Projects in process
+- Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
 
 ## Resources
 #### Google Drive
