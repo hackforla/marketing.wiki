@@ -18,6 +18,7 @@
 
 ### Projects in Process
 - Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
+- [Videos for org and projects](https://github.com/hackforla/marketing/wiki/Videos)
 
 ## Resources
 #### Google Drive
