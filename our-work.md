@@ -17,3 +17,9 @@
 - [Marketing and Communications](https://drive.google.com/drive/u/0/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ) - OLD
 #### Slack Channel
 - Marketing Slack channel [#hfla-marketing](https://app.slack.com/client/T04502KQX/C050L8Z5K)
+#### HfLA Social Media link
+- [Twitter](https://twitter.com/hackforla)
+- [Instagram](https://www.instagram.com/hackforla)
+- [GitHub hackforla](https://github.com/hackforla)
+- [Facebook](https://www.facebook.com/hackforla)
+- [Youtube temp link](https://www.youtube.com/channel/UCOl_a9rl1FykCd3ZO0yN6uQ)
