@@ -2,7 +2,7 @@ Welcome to the marketing wiki!
 
 #### 🤝 [Partner with us]
 #### 💻 [Our Work]()
-#### 🙋 [Get Involved]()
+#### 🙋 [Get Involved](#join-marketing-cop)
 #### 🧑🏾‍🤝‍🧑🏼 [About Us]()
 
 ### GitHub Project Boards for prioritizing issues and tracking tasks
