@@ -71,9 +71,11 @@ Welcome to the marketing wiki!
 
 ### Marketing Guides 
 - [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
+
 ### Google Drive
 
-- [Marketing and Communications](https://drive.google.com/drive/u/1/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ)
+- [Marketing and Communications - NEW](https://drive.google.com/drive/folders/0AGAUfr5IS2YZUk9PVA)
+- [Marketing and Communications - OLD](https://drive.google.com/drive/u/0/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ)
 
 ### Slack Channel
 
