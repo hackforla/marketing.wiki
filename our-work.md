@@ -3,10 +3,9 @@
 ### Where we do the work
 - [Project Board, Issues, and Issue templates](https://github.com/hackforla/marketing/wiki/Project-Board,-Issues,-and-Issue-templates)
 
-
-
-
 ### Tutorials
+(see Marketing Guides below under Projects in Progress)
+
 ### Completed projects
 #### Created Issue templates for
 - Project Marketing Epic
@@ -17,7 +16,7 @@
 #### Created recruitment messaging for new marketing volunteers
 - [Marketing Team Recruitment Messaging Document](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit?usp=sharing)
 
-### Projects in process
+### Projects in Process
 - Marketing Guides: see knowledgebase project board for issues in progress [P: Guides: Knowledgebase Content Tracker, Marketing tab](https://github.com/orgs/hackforla/projects/40/views/10)
 
 ## Resources
