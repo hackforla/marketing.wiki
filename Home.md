@@ -79,7 +79,7 @@ Welcome to the marketing wiki!
 
 ### Google Drive
 
-- [Marketing and Communications - NEW](https://drive.google.com/drive/folders/0AGAUfr5IS2YZUk9PVA)
+- [Marketing (Community of Practice) - NEW](https://drive.google.com/drive/folders/0AGAUfr5IS2YZUk9PVA)
 - [Marketing and Communications - OLD](https://drive.google.com/drive/u/0/folders/1EvzFDzeqZ0bWaO1doGitKa8k4Jm_78oJ)
 
 ### Slack Channel
