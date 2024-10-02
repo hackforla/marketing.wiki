@@ -79,7 +79,7 @@
 
 - Marketing Slack channel [#hfla-marketing](https://app.slack.com/client/T04502KQX/C050L8Z5K)
 
-### Resources
+### Messaging
 - [Marketing Team Recruitment Messaging Document](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit?usp=sharing)
 
 
