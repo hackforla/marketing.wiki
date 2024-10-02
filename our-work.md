@@ -7,6 +7,9 @@
 (see Marketing Guides below under Projects in Progress)
 
 ### Completed projects
+#### Created Labels for all projects and CoPs
+- See [Project Labels](https://github.com/hackforla/marketing/labels?q=P%3A+)
+- See [CoP labels](https://github.com/hackforla/marketing/labels?q=CoP%3A)
 #### Created Issue templates for
 - Project Marketing Epic
 - Project Marketing Asset Collection
